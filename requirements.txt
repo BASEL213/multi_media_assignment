@@ -1,0 +1,10 @@
+streamlit
+google-generativeai
+chromadb
+pypdfium2
+pillow
+python-dotenv
+pandas
+matplotlib
+requests
+openai
